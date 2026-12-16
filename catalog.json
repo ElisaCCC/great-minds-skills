@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0",
+  "skills": [
+    {
+      "name": "Dan Koe",
+      "path": "skills/dan-koe-perspective",
+      "topics": [
+        "个人商业",
+        "写作",
+        "项目学习",
+        "solo business",
+        "writing",
+        "project learning"
+      ],
+      "methods": [
+        "读者任务",
+        "需求验证",
+        "reader outcomes",
+        "demand testing"
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "source": "a5b306e"
+    }
+  ]
+}
