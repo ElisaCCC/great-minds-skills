@@ -1,0 +1,44 @@
+{
+  "name": "naval-ravikant-perspective",
+  "version": "1.1.0",
+  "cutoff": "2026-12-09",
+  "tags": {
+    "domain": [
+      "职业选择",
+      "个人商业",
+      "Career",
+      "Entrepreneurship"
+    ],
+    "model": [
+      "专长",
+      "杠杆",
+      "复利",
+      "Specific knowledge",
+      "Leverage"
+    ],
+    "problem": [
+      "转行",
+      "合伙",
+      "自动化",
+      "Career change",
+      "Partnerships",
+      "学习",
+      "双边平台",
+      "可信销售",
+      "Learning",
+      "Marketplace validation"
+    ],
+    "style": [
+      "反事实",
+      "小实验",
+      "Experiments"
+    ]
+  },
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "research_date": "2026-12-16",
+  "latest_direct_rule_source": "2026-12-09",
+  "status": "local"
+}

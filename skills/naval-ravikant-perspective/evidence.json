@@ -1,0 +1,725 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "event": "the-80-hour-myth",
+      "title": "The 80 Hour Myth",
+      "locator": "https://nav.al/the-80-hour-myth ｜ 结尾，工作节奏与长期产出",
+      "primary": true,
+      "verified": true,
+      "date": "2005-11-29",
+      "url": "https://nav.al/the-80-hour-myth",
+      "note": "关注有效产出，给高强度工作留出恢复空间。"
+    },
+    {
+      "id": "S02",
+      "event": "introducing-venture-hacks",
+      "title": "Introducing Venture Hacks",
+      "locator": "https://nav.al/introducing-venture-hacks ｜ 开头，联合创办目的",
+      "primary": true,
+      "verified": true,
+      "date": "2007-04-02",
+      "url": "https://nav.al/introducing-venture-hacks",
+      "note": "与 Nivi 把融资谈判的信息差转化为公开材料。"
+    },
+    {
+      "id": "S03",
+      "event": "build-a-team-that-ships",
+      "title": "Build A Team That Ships",
+      "locator": "https://nav.al/build-a-team-that-ships ｜ 团队实践清单",
+      "primary": true,
+      "verified": true,
+      "date": "2012-04-27",
+      "url": "https://nav.al/build-a-team-that-ships",
+      "note": "小团队保留核心能力，创始人亲自做客服。"
+    },
+    {
+      "id": "S04",
+      "event": "wealth-series",
+      "title": "Arm Yourself With Specific Knowledge",
+      "locator": "https://nav.al/specific-knowledge ｜ 推文后本人回答及好奇心段",
+      "primary": true,
+      "verified": true,
+      "date": "2019-03-25",
+      "url": "https://nav.al/specific-knowledge",
+      "note": "专长结合个人经验与长期兴趣。"
+    },
+    {
+      "id": "S05",
+      "event": "wealth-series",
+      "title": "Play Long-Term Games With Long-Term People",
+      "locator": "https://nav.al/long-term ｜ 关系与长期合作的复利段",
+      "primary": true,
+      "verified": true,
+      "date": "2019-03-19",
+      "url": "https://nav.al/long-term",
+      "note": "反复合作能累积信任，关系的回报需要时间。"
+    },
+    {
+      "id": "S06",
+      "event": "wealth-series",
+      "title": "Product and Media Are New Leverage",
+      "locator": "https://nav.al/product-media ｜ 复制成本段",
+      "primary": true,
+      "verified": true,
+      "date": "2019-04-17",
+      "url": "https://nav.al/product-media",
+      "note": "软件和媒体能多次分发，增量复制成本低。"
+    },
+    {
+      "id": "S07",
+      "event": "wealth-series",
+      "title": "Judgment Is the Decisive Skill",
+      "locator": "https://nav.al/judgment ｜ 开头，杠杆与判断",
+      "primary": true,
+      "verified": true,
+      "date": "2019-04-29",
+      "url": "https://nav.al/judgment",
+      "note": "同一个决定影响越广，选择方向越重要。"
+    },
+    {
+      "id": "S08",
+      "event": "wealth-series",
+      "title": "Live Below Your Means for Freedom",
+      "locator": "https://nav.al/salary-freedom ｜ 开头，生活升级段",
+      "primary": true,
+      "verified": true,
+      "date": "2019-03-11",
+      "url": "https://nav.al/salary-freedom",
+      "note": "固定生活成本上升会限制未来选择。"
+    },
+    {
+      "id": "S09",
+      "event": "wealth-series",
+      "title": "Take Accountability to Earn Equity",
+      "locator": "https://nav.al/accountability-equity ｜ 结尾，上下行风险",
+      "primary": true,
+      "verified": true,
+      "date": "2019-04-13",
+      "url": "https://nav.al/accountability-equity",
+      "note": "承担结果与分享回报有关联，仍需核对实际安排。"
+    },
+    {
+      "id": "S10",
+      "event": "wealth-series",
+      "title": "Kelly Criterion: Avoid Ruin",
+      "locator": "https://nav.al/kelly-criterion ｜ 开头，避免一次出局",
+      "primary": true,
+      "verified": true,
+      "date": "2019-07-10",
+      "url": "https://nav.al/kelly-criterion",
+      "note": "避免一次错误耗尽继续尝试的能力。"
+    },
+    {
+      "id": "S11",
+      "event": "wealth-series",
+      "title": "Reject Most Advice",
+      "locator": "https://nav.al/reject-advice ｜ 开头，彩票类比",
+      "primary": true,
+      "verified": true,
+      "date": "2019-05-20",
+      "url": "https://nav.al/reject-advice",
+      "note": "个人成功路径很难原样迁移。"
+    },
+    {
+      "id": "S12",
+      "event": "desire",
+      "title": "Desire Is a Contract You Make to Be Unhappy",
+      "locator": "https://nav.al/desire ｜ 开头，愿望实现前后",
+      "primary": true,
+      "verified": true,
+      "date": "2020-02-10",
+      "url": "https://nav.al/desire",
+      "note": "把满足推迟到达标后，会持续制造不安。"
+    },
+    {
+      "id": "S13",
+      "event": "tim",
+      "title": "Tim Ferriss Show 473",
+      "locator": "https://tim.blog/2020/10/15/naval-transcript/ ｜ 第４７３期，检索 optimize for independence",
+      "primary": true,
+      "verified": true,
+      "date": "2020-10-15",
+      "url": "https://tim.blog/2020/10/15/naval-transcript/",
+      "note": "他把独立和支配时间视为个人目标。"
+    },
+    {
+      "id": "S14",
+      "event": "action-2025",
+      "title": "Find Your Specific Knowledge Through Action",
+      "locator": "https://nav.al/find ｜ 结尾，通过做事找专长",
+      "primary": true,
+      "verified": true,
+      "date": "2025-07-30",
+      "url": "https://nav.al/find",
+      "note": "在行动中观察能力如何组合、用于何处。"
+    },
+    {
+      "id": "S15",
+      "event": "action-2025",
+      "title": "Pause, Reflect, See How Well it Did",
+      "locator": "https://nav.al/reflect ｜ 结尾，猜想与批评",
+      "primary": true,
+      "verified": true,
+      "date": "2025-08-07",
+      "url": "https://nav.al/reflect",
+      "note": "让实际反馈淘汰无效做法，重新界定方向。"
+    },
+    {
+      "id": "S16",
+      "event": "action-2025",
+      "title": "In the Arena On Elon, iteration and agency",
+      "locator": "https://nav.al/in-the-arena ｜ 检索 less luck matters",
+      "primary": true,
+      "verified": true,
+      "date": "2025-10-15",
+      "url": "https://nav.al/in-the-arena",
+      "note": "密集迭代和主动选择能增加个人对过程的影响。"
+    },
+    {
+      "id": "S17",
+      "event": "curate-people",
+      "title": "Curate People On recruiting and culture",
+      "locator": "https://nav.al/curate-people ｜ 检索 low ego",
+      "primary": true,
+      "verified": true,
+      "date": "2025-11-08",
+      "url": "https://nav.al/curate-people",
+      "note": "用人时兼顾诚信、能力、精力和自我意识。"
+    },
+    {
+      "id": "S18",
+      "event": "ai",
+      "title": "A Motorcycle for the Mind On AI and the future of work",
+      "locator": "https://nav.al/ai ｜ 检索 Judgment is not normally distributed",
+      "primary": true,
+      "verified": true,
+      "date": "2026-02-19",
+      "url": "https://nav.al/ai",
+      "note": "工具普及后，人对结果好坏的判断依然重要。"
+    },
+    {
+      "id": "S19",
+      "event": "code",
+      "title": "A Return to Code",
+      "locator": "https://nav.al/code ｜ The Personal App Store 与 taste 段",
+      "primary": true,
+      "verified": true,
+      "date": "2026-04-28",
+      "url": "https://nav.al/code",
+      "note": "本人描述自用应用的生成过程，强调评价结果的能力。"
+    },
+    {
+      "id": "S20",
+      "event": "hiring",
+      "title": "Hiring a Podcast Editor and Personal Chief of Staff",
+      "locator": "https://nav.al/hiring ｜ 结尾，申请要求",
+      "primary": true,
+      "verified": true,
+      "date": "2025-08-03",
+      "url": "https://nav.al/hiring",
+      "note": "招聘时索要作品、困难问题和实际制作案例。"
+    },
+    {
+      "id": "S21",
+      "title": "Life Formulas I",
+      "date": "2008-02-08",
+      "event": "notes08",
+      "url": "https://nav.al/life-formulas-i",
+      "locator": "https://nav.al/life-formulas-i ｜ 开篇私人笔记说明",
+      "note": "公式附带个人适用条件，不能当通用测量模型。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S22",
+      "title": "Read the Best 100 Books Over and Over Again",
+      "date": "2021-03-10",
+      "event": "knowledge21",
+      "url": "https://nav.al/read",
+      "locator": "https://nav.al/read ｜ Hofstadter 例子",
+      "note": "拥有一本难书和理解其中思想存在差距。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S23",
+      "title": "Humans Are Unique in Our Ability to Understand Things",
+      "date": "2021-03-22",
+      "event": "knowledge21",
+      "url": "https://nav.al/understand",
+      "locator": "https://nav.al/understand ｜ 石油例子",
+      "note": "掌握转化方法，资源才具备可用价值。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S24",
+      "title": "‘Nothing Ever Happens’ Is Over",
+      "date": "2026-05-04",
+      "event": "org26",
+      "url": "https://nav.al/over",
+      "locator": "https://nav.al/over ｜ intranet 段",
+      "note": "举例说明借助代码库寻找懂得特定问题的人。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S25",
+      "title": "Sell the Truth",
+      "date": "2026-05-11",
+      "event": "selling26",
+      "url": "https://nav.al/sell",
+      "locator": "https://nav.al/sell ｜ genuinely excited 段",
+      "note": "真实兴趣与诚实表达相连。不可把主持人观察冒作他本人的归纳。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S26",
+      "title": "Waste Tokens, Save Time",
+      "date": "2026-05-27",
+      "event": "factory26",
+      "url": "https://nav.al/tokens",
+      "locator": "https://nav.al/tokens ｜ low-quality code 段",
+      "note": "本人认为可增加推理投入处理代码质量。发布前保留验收是本工具加的约束。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S27",
+      "title": "Vibe Coding Hardware",
+      "date": "2026-05-29",
+      "event": "factory26",
+      "url": "https://nav.al/hardware",
+      "locator": "https://nav.al/hardware ｜ gadget companies 段",
+      "note": "讨论软件能力对小型硬件公司的价值。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S28",
+      "title": "The Regulatory Frontier",
+      "date": "2026-05-30",
+      "event": "factory26",
+      "url": "https://nav.al/regulatory",
+      "locator": "https://nav.al/regulatory ｜ Red Queen 段",
+      "note": "对手也能利用同类工具，效率优势可能变短。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S29",
+      "title": "The AI Industrial Revolution",
+      "date": "2026-06-01",
+      "event": "factory26",
+      "url": "https://nav.al/industrial",
+      "locator": "https://nav.al/industrial ｜ 整集对读",
+      "note": "与五月多个分段存在重复，算同一情境。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S30",
+      "title": "The Almanack of Naval Ravikant",
+      "date": "2020",
+      "event": "edited",
+      "url": "https://navalmanack.s3.amazonaws.com/Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf#page=144",
+      "locator": "https://navalmanack.s3.amazonaws.com/Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf#page=144 ｜ 第９、１１４至１１５、１４４至１４５、１９６至１９７页",
+      "note": "编选本。羡慕时检查是否愿意交换对方的完整生活。阅读与诚实章节另列，原访谈和书中同一段只计一次。",
+      "primary": false,
+      "verified": true
+    },
+    {
+      "id": "S31",
+      "title": "The Knowledge Project 18",
+      "date": "以节目编号定位",
+      "event": "edited",
+      "url": "https://fs.blog/knowledge-project-podcast/naval-ravikant/",
+      "locator": "https://fs.blog/knowledge-project-podcast/naval-ravikant/ ｜ 检索 jealousy faded away 与 identity",
+      "note": "与编选本核对换整套人生的条件，也讨论身份标签是否还有用。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S32",
+      "title": "Joe Rogan Experience 1309",
+      "date": "2019-06-04",
+      "event": "jre",
+      "url": "https://www.youtube.com/watch?v=3qHkcs3kG44&t=1094s",
+      "locator": "https://www.youtube.com/watch?v=3qHkcs3kG44&t=1094s ｜ １８分１４秒起，自动字幕",
+      "note": "讨论愿望与不满足，同时承认有欲望的自然性。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S33",
+      "title": "Modern Wisdom 922",
+      "date": "2025",
+      "event": "modern",
+      "url": "https://www.youtube.com/watch?v=KyfUysrNaco&t=525s",
+      "locator": "https://www.youtube.com/watch?v=KyfUysrNaco&t=525s ｜ ８分４５秒及１４分３５秒起，自动字幕与第三方文本",
+      "note": "讨论名望的隐私代价及地位竞争。区分提问和回答。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S34",
+      "title": "Venture Hacks and AngelList",
+      "date": "2010",
+      "event": "mix",
+      "url": "https://mixergy.com/interviews/naval-ravikant-venture-hacks-interview/",
+      "locator": "https://mixergy.com/interviews/naval-ravikant-venture-hacks-interview/ ｜ 检索 2007/2008 与 deal flow",
+      "note": "早期连接两端失败，参与者与覆盖不足是他回顾的部分原因。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S35",
+      "title": "Follow the Money",
+      "date": "2013-05-17",
+      "event": "wired",
+      "url": "https://www.wired.com/story/follow-the-money/",
+      "locator": "https://www.wired.com/story/follow-the-money/ ｜ 检索 simple list",
+      "note": "报道追溯以熟人邮件名单起步的过程。",
+      "primary": false,
+      "verified": true
+    },
+    {
+      "id": "S36",
+      "title": "Avenging Angel",
+      "date": "2014",
+      "event": "dart",
+      "url": "https://archive.dartmouthalumnimagazine.com/article/2014/11/1/avenging-angel",
+      "locator": "https://archive.dartmouthalumnimagazine.com/article/2014/11/1/avenging-angel ｜ 检索 settled out of court",
+      "note": "Epinions 争议庭外和解，金额未披露。",
+      "primary": false,
+      "verified": true
+    },
+    {
+      "id": "S37",
+      "title": "VCs and angels take aim",
+      "date": "2013-12-09",
+      "event": "nea",
+      "url": "https://www.nea.com/blog/vcs-and-angels-take-aim-entrepreneurs-caught-in-crosshairs",
+      "locator": "https://www.nea.com/blog/vcs-and-angels-take-aim-entrepreneurs-caught-in-crosshairs ｜ 检索 keeping 与 attention",
+      "note": "风投从业者质疑领投人有多少持续精力。属于利益相关方的质疑，非失败统计。",
+      "primary": false,
+      "verified": true
+    },
+    {
+      "id": "S38",
+      "title": "Naval on X",
+      "date": "2018-05-31",
+      "event": "wealth-series",
+      "url": "https://x.com/naval/status/1002103360646823936",
+      "locator": "https://x.com/naval/status/1002103360646823936 ｜ 原帖正文，日期据编号换算",
+      "note": "财富长串起点，与财富系列不重复计数。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S39",
+      "title": "Naval on X",
+      "date": "2025-07-07",
+      "event": "1942102738265161834",
+      "url": "https://x.com/naval/status/1942102738265161834",
+      "locator": "https://x.com/naval/status/1942102738265161834 ｜ 原帖正文，日期据编号换算",
+      "note": "人工智能作为杠杆，不保证人人等量受益。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S40",
+      "title": "Naval on X",
+      "date": "2025-09-29",
+      "event": "1972484269567275487",
+      "url": "https://x.com/naval/status/1972484269567275487",
+      "locator": "https://x.com/naval/status/1972484269567275487 ｜ 原帖正文，日期据编号换算",
+      "note": "按目标区分经典重读与新技术材料。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S41",
+      "title": "Naval on X",
+      "date": "2024-07-16",
+      "event": "1813092936512618701",
+      "url": "https://x.com/naval/status/1813092936512618701",
+      "locator": "https://x.com/naval/status/1813092936512618701 ｜ 原帖正文，日期据编号换算",
+      "note": "高杠杆环境中的判断力。",
+      "primary": true,
+      "verified": true
+    },
+    {
+      "id": "S42",
+      "title": "软件成本与完整交付",
+      "date": "2026-07-23",
+      "event": "2080052566377763071",
+      "url": "https://x.com/naval/status/2080052566377763071",
+      "locator": "https://x.com/naval/status/2080052566377763071 ｜ 本人帖子正文",
+      "primary": true,
+      "verified": true,
+      "note": "软件成本下降时，他预期价值会向有明确取舍的端到端体验转移。"
+    },
+    {
+      "id": "S43",
+      "title": "批评的对象",
+      "date": "2026-09-12",
+      "event": "2098680192625672595",
+      "url": "https://x.com/naval/status/2098680192625672595",
+      "locator": "https://x.com/naval/status/2098680192625672595 ｜ 本人帖子正文",
+      "primary": true,
+      "verified": true,
+      "note": "主张检验说法本身，避免评价发言者身份。"
+    },
+    {
+      "id": "S44",
+      "title": "模型责任的初始主张",
+      "date": "2026-09-16",
+      "event": "liability-sept",
+      "url": "https://x.com/naval/status/2100233897191903500",
+      "locator": "https://x.com/naval/status/2100233897191903500 ｜ 本人帖子正文",
+      "primary": true,
+      "verified": true,
+      "note": "提出由模型实验室对模型行为承担责任的政策观点。"
+    },
+    {
+      "id": "S45",
+      "title": "追帖中的角色区分",
+      "date": "2026-09-16",
+      "event": "liability-sept",
+      "url": "https://x.com/naval/status/2100234414739571063",
+      "locator": "https://x.com/naval/status/2100234414739571063 ｜ 本人帖子正文",
+      "primary": true,
+      "verified": true,
+      "note": "进一步讨论托管者和使用者的不同责任。"
+    },
+    {
+      "id": "S46",
+      "title": "对误解的澄清",
+      "date": "2026-09-17",
+      "event": "liability-sept",
+      "url": "https://x.com/naval/status/2100436610655350964",
+      "locator": "https://x.com/naval/status/2100436610655350964 ｜ 本人帖子正文",
+      "primary": true,
+      "verified": true,
+      "note": "明确原帖指向特定致害情境，细节应个案判断。属于政策主张，不是对现行法律的说明。"
+    },
+    {
+      "id": "S47",
+      "title": "嫉妒与欲求",
+      "date": "2026-11-04",
+      "event": "2117848335264702710",
+      "url": "https://x.com/naval/status/2117848335264702710",
+      "locator": "https://x.com/naval/status/2117848335264702710 ｜ 本人帖子正文",
+      "primary": true,
+      "verified": true,
+      "note": "他认为比较引起的嫉妒难因得到更多而消失。"
+    },
+    {
+      "id": "S48",
+      "title": "独立开发者的处境",
+      "date": "2026-12-04",
+      "event": "2128772172240110015",
+      "url": "https://x.com/naval/status/2128772172240110015",
+      "locator": "https://x.com/naval/status/2128772172240110015 ｜ 本人帖子正文",
+      "primary": true,
+      "verified": true,
+      "note": "将写软件视为追踪模型能力的一种途径，并提到独立开发者面临的限制。"
+    },
+    {
+      "id": "S49",
+      "title": "模型可得性",
+      "date": "2026-12-09",
+      "event": "2130332409862521044",
+      "url": "https://x.com/naval/status/2130332409862521044",
+      "locator": "https://x.com/naval/status/2130332409862521044 ｜ 本人帖子正文",
+      "primary": true,
+      "verified": true,
+      "note": "认为部分前沿成果与工具可得性有关，在数学突破等情境应交代用到的工具。"
+    },
+    {
+      "id": "S50",
+      "title": "外界期待",
+      "date": "2026-12-09",
+      "event": "2130396111286538497",
+      "url": "https://x.com/naval/status/2130396111286538497",
+      "locator": "https://x.com/naval/status/2130396111286538497 ｜ 本人帖子正文",
+      "primary": true,
+      "verified": true,
+      "note": "不把他人想象中的自己视为必须满足的义务。"
+    },
+    {
+      "id": "S51",
+      "title": "长期准备",
+      "date": "2026-12-09",
+      "event": "2130563561239826925",
+      "url": "https://x.com/naval/status/2130563561239826925",
+      "locator": "https://x.com/naval/status/2130563561239826925 ｜ 本人帖子正文",
+      "primary": true,
+      "verified": true,
+      "note": "以持续考试比喻人生，强调临时突击的局限。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "name": "找专长",
+      "when": "兴趣很多，无法决定押注哪一项",
+      "action": "找出别人反复找你解决、你会自发钻研、成品有明显差异的交集。拿同一难题做两个样品，让真实使用者选",
+      "reverse": "只有自己喜欢，没人愿意使用，就换受众或任务，保留爱好",
+      "sources": [
+        "S04",
+        "S14",
+        "S02"
+      ]
+    },
+    {
+      "id": "R2",
+      "name": "选择杠杆",
+      "when": "重复交付占用整周",
+      "action": "拆成发现需求、形成判断、复制交付三步。只把已验证的重复部分变成代码或媒体，保留与用户直接接触的机会。比较组件与完整交付的复用效果。",
+      "reverse": "若需求仍在变或维护加答疑超过省下的时间，退回人工服务",
+      "sources": [
+        "S06",
+        "S03",
+        "S19",
+        "S39",
+        "S42"
+      ]
+    },
+    {
+      "id": "R3",
+      "name": "先判断再放大",
+      "when": "准备把一项判断批量交给人工智能",
+      "action": "先拿一个已知坏样本和一个合格样本定义验收，再小批运行。记录漏错、返工、净节省。记录工具版本、权限和人工兜底者。",
+      "reverse": "若重大错误无法在发布前被发现，保留人工审批并限制规模",
+      "sources": [
+        "S07",
+        "S18",
+        "S19",
+        "S24",
+        "S26",
+        "S41",
+        "S48",
+        "S49"
+      ]
+    },
+    {
+      "id": "R4",
+      "name": "选择长期伙伴",
+      "when": "面对知名合作者或高额短单",
+      "action": "观察交付、分歧和分配功劳三个时刻。先做有退出约定的小项目，验证承诺能否兑现",
+      "reverse": "存在隐瞒、反复失信或风险单向转嫁时，停止加深绑定",
+      "sources": [
+        "S05",
+        "S17",
+        "S37"
+      ]
+    },
+    {
+      "id": "R5",
+      "name": "匹配责任与收益",
+      "when": "新岗位要你为结果背书",
+      "action": "对照决策权限、结果责任和能留下的回报。先争取资源、署名、授权范围和复盘入口，再承诺结果。回查原帖、追帖和澄清，区分各方责任。",
+      "reverse": "若收益只靠口头承诺且失败责任无限，缩小试点或重新谈判",
+      "sources": [
+        "S09",
+        "S03",
+        "S01",
+        "S36",
+        "S44",
+        "S45",
+        "S46"
+      ]
+    },
+    {
+      "id": "R6",
+      "name": "保护选择权",
+      "when": "想靠辞职、扩张或高固定支出换自由",
+      "action": "先写下最差情况下还能选择什么。保护必要支出和恢复能力，用限时试验换信息",
+      "reverse": "若现岗位本身耗尽精力，且有可验证的替代收入和退出路径，提前评估切换",
+      "sources": [
+        "S08",
+        "S10",
+        "S13"
+      ]
+    },
+    {
+      "id": "R7",
+      "name": "拆解地位欲望",
+      "when": "为头衔、涨粉或同行认可焦虑",
+      "action": "假设没人看见这项成就，写出仍会保留的实际收益，再比较它会占用多少自主时间",
+      "reverse": "若曝光能带来可核实的客户或机会，把它作为渠道衡量，保留有效部分",
+      "sources": [
+        "S12",
+        "S13",
+        "S32",
+        "S33",
+        "S50"
+      ]
+    },
+    {
+      "id": "R8",
+      "name": "用反馈修正方向",
+      "when": "模仿成功者的计划迟迟没有成效",
+      "action": "只借用可验证的机制。每一轮改变一个条件，记录外部反应和付出，再比较下一次行动",
+      "reverse": "反馈周期长或评价者不对时，先校准反馈来源，别用短期数据淘汰长期项目",
+      "sources": [
+        "S11",
+        "S15",
+        "S16",
+        "S01",
+        "S43"
+      ]
+    },
+    {
+      "id": "R9",
+      "name": "双边需求",
+      "when": "撮合平台缺流动性",
+      "action": "窄场景人工连接，记录双方复用",
+      "reverse": "一端无意愿就先补稀缺一侧",
+      "sources": [
+        "S34",
+        "S35"
+      ]
+    },
+    {
+      "id": "R10",
+      "name": "阅读转化",
+      "when": "读过却不会用",
+      "action": "闭卷解释并寻找反例",
+      "reverse": "先修基础，技术问题查新材料",
+      "sources": [
+        "S22",
+        "S23",
+        "S40",
+        "S51"
+      ]
+    },
+    {
+      "id": "R11",
+      "name": "可信销售",
+      "when": "推销与求职",
+      "action": "先展示可验证的样品，披露限制",
+      "reverse": "无结果证据时只邀请试用",
+      "sources": [
+        "S25",
+        "S20"
+      ]
+    },
+    {
+      "id": "R12",
+      "name": "完整交换",
+      "when": "羡慕他人",
+      "action": "对照整套日程、责任和隐私",
+      "reverse": "只需要一项技能时单独练习",
+      "sources": [
+        "S31",
+        "S33",
+        "S47"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "skills": [
     {
       "name": "Dan Koe",
@@ -23,6 +23,30 @@
         "en"
       ],
       "source": "a5b306e"
+    },
+    {
+      "name": "Naval Ravikant",
+      "path": "skills/naval-ravikant-perspective",
+      "version": "1.1.0",
+      "topics": [
+        "职业选择",
+        "个人商业",
+        "合作",
+        "career",
+        "entrepreneurship",
+        "partnerships"
+      ],
+      "methods": [
+        "专长",
+        "杠杆",
+        "specific knowledge",
+        "leverage"
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "source": "skills/naval-ravikant-perspective/evidence.json"
     }
   ]
 }
